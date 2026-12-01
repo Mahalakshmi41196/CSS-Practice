@@ -1,14 +1,121 @@
 
-/* CSS Flexbox Practice */
+/* CSS Flexbox */
 
-h1 {
-    color: purple;
-    text-align: center;
-    font-size: 40px;
+.container {
+    display: flex;
 }
 
-p {
-    color: blue;
-    text-align: center;
-    font-size: 20px;
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* 3. CSS FLEXBOX - ROW REVERSE*/
+
+.container-reverse {
+    display: flex;
+    flex-direction: row-reverse;
+}
+/* 4. CSS FLEXBOX - COLUMN REVERSE */
+
+.container-column-reverse {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+/* 5. CSS FLEXBOX - WRAP*/
+
+.container-wrap {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+    /* 5. CSS FLEXBOX - WRAP */
+
+.container-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    width: 300px;
+}
+
+/* 6. CSS FLEXBOX - NOWRAP */
+
+.container-nowrap {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 300px;
+}
+
+/* 7. CSS FLEXBOX - WRAP REVERSE*/
+
+.container-wrap-reverse {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    width: 300px;
+}
+/*  8. CSS FLEXBOX - JUSTIFY CONTENT */
+
+.container-justify {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: lightgray;
+}
+
+/* 9. CSS FLEXBOX - FLEX START*/
+
+.container-flex-start {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    background-color: lightgray;
+}
+
+/*10. CSS FLEXBOX - FLEX END*/
+
+.container-flex-end {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    background-color: lightgray;
+}
+
+/*11. CSS FLEXBOX - SPACE BETWEEN*/
+
+.container-space-between {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-color: lightgray;
+}
+
+/*12. CSS FLEXBOX - SPACE AROUND*/
+
+.container-space-around {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background-color: lightgray;
+}
+
+/* 13. CSS FLEXBOX - SPACE EVENLY*/
+
+.container-space-evenly {
+
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    background-color: lightgray;
+
 }
