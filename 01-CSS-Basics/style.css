@@ -1,0 +1,16 @@
+/* CSS Basics */
+
+/* Heading Style */
+h1 {
+    color: purple;
+    font-size: 40px;
+    text-align: center;
+}
+
+/* Paragraph Style */
+
+p{
+  color: blue;
+  font-size:20px;
+  text-align: center;
+}
