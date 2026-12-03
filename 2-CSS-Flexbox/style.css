@@ -119,3 +119,335 @@
     background-color: lightgray;
 
 }
+.container-align-items{
+    display:flex;
+    align-items:center;
+    height:300px;
+    background-color:lightgray;
+    
+}
+
+/* 15. CSS FLEXBOX - ALIGN FLEX START */
+
+.container-align-start {
+    display: flex;
+    align-items: flex-start;
+    height: 300px;
+    background-color: lightgray;
+}
+
+/* 16.CSS FLEXBOX - ALIGN FLEX END */
+
+.container-align-end {
+    display:flex;
+    align-items:flex-end;
+    height:300px;
+    background-color:lightgray;
+}
+
+/* 17. CSS FLEXBOX - ALIGN STRETCH*/
+
+.container-align-stretch {
+    display: flex;
+    align-items: stretch;
+    height: 300px;
+    background-color: lightgray;
+}
+
+.box-stretch {
+    width: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*18. CSS FLEXBOX - ALIGN CONTENt*/
+
+.container-align-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    height: 400px;
+    width: 350px;
+    background-color: lightgray;
+}
+
+/*CSS FLEXBOX -GAP*/
+
+.container-gap {
+    display: flex;
+    gap: 20px;
+
+    background-color: lightgray;
+}
+
+/*20. CSS FLEXBOX - ROW GAP*/
+
+.container-row-gap {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+    width: 350px;
+    background-color: lightgray;
+}
+
+/*21. CSS FLEXBOX - COLUMN GAp */
+
+.container-column-gap {
+    display: flex;
+    column-gap: 30px;
+    background-color: lightgray;
+}
+
+/* 22. CSS FLEXBOX - FLEX PROPERTY*/
+
+.container-flex {
+    display: flex;
+    background-color: lightgray;
+}
+
+.box-flex {
+    background-color: purple;
+    color: white;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+/* =================================
+   23. CSS FLEXBOX - ORDER
+================================= */
+
+.container-order {
+    display: flex;
+    background-color: lightgray;
+}
+
+.box-order {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box1 {
+    order: 4;
+}
+
+.box2 {
+    order: 3;
+}
+
+.box3 {
+    order: 2;
+}
+
+.box4 {
+    order: 1;
+}
+
+/* 24. CSS FLEXBOX - FLEX GROW*/
+
+.container-grow {
+    display: flex;
+    background-color: lightgray;
+}
+
+.box-grow {
+
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-grow: 1;
+}
+
+/*25. CSS FLEXBOX - FLEX SHRINK*/
+
+.container-shrink {
+    display: flex;
+    width: 300px;
+    background-color: lightgray;
+}
+
+.box-shrink {
+    width: 200px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 1;
+}
+
+/* 26. CSS FLEXBOX - FLEX BASIS*/
+
+.container-basis {
+    display: flex;
+    background-color: lightgray;
+}
+
+.box-basis {
+
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-basis: 200px;
+}
+
+/*  27. CSS FLEXBOX - ALIGN SELF*/
+
+.container-self {
+    display: flex;
+    height: 300px;
+    background-color: lightgray;
+    align-items: flex-start;
+}
+
+.box-self {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-self1 {
+    align-self: flex-start;
+}
+
+.box-self2 {
+    align-self: center;
+}
+
+.box-self3 {
+    align-self: flex-end;
+}
+
+/* =================================
+   28. CSS FLEXBOX - FLEX FLOW
+================================= */
+
+.container-flow {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: lightgray;
+}
+
+.box-flow {
+
+    width: 150px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* =================================
+   29. CSS FLEXBOX - MARGIN AUTO
+================================= */
+
+.container-auto {
+    display: flex;
+    background-color: lightgray;
+}
+
+.box-auto {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-auto3 {
+    margin-left: auto;
+}
+
+/* =================================
+   30. CSS FLEXBOX - NESTED FLEXBOX
+================================= */
+
+.container-nested {
+    display: flex;
+    align-items: center;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+.inner-container {
+    display: flex;
+    background-color: pink;
+    margin: 10px;
+}
+
+.box-nested {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =================================
+   31. CSS FLEXBOX - INLINE FLEX
+================================= */
+
+.container-inline-flex {
+    display: inline-flex;
+    background-color: lightgray;
+    margin: 10px;
+}
+
+.box-inline {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
