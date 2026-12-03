@@ -1,0 +1,105 @@
+
+.container {
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: purple;
+    padding: 20px;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.nav-links a {
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: yellow;
+}
+
+
+
+.hero {
+    text-align: center;
+    padding: 40px;
+}
+
+.hero h1 {
+    color: purple;
+    font-size: 35px;
+}
+
+.hero p {
+    color: gray;
+    font-size: 18px;
+}
+
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.box {
+    background-color: #f3e8ff;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.box h3 {
+    color: purple;
+}
+
+.box p {
+    color: gray;
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+  
+.box {
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    background-color: #e9d5ff;
+    box-shadow: 0 5px 15px #d8b4fe;
+}
+
+

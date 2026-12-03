@@ -1,0 +1,92 @@
+
+.container {
+    display: grid;
+}
+
+.box {
+    background-color: purple;
+    color: white;
+    padding: 20px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.box {
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.grid-repeat {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.box {
+    background-color: green;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.grid-rows {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100px 150px;
+    gap: 10px;
+}
+
+.row-box {
+    background-color: orange;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.column-gap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+}
+
+.column-box {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.row-gap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 30px;
+}
+
+.row-gap-box     {
+    background-color: red;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.grid-gap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.gap-box {
+    background-color: teal;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
